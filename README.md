@@ -10,4 +10,4 @@ Before engineering I worked in hospital operating rooms and clinical labs, so I 
 
 Client work (private code): lead engineer on the [BerryWell Institute](https://berrywellinstitute.com) platform, an anesthesia education product with branching clinical simulations and a live patient monitor.
 
-AWS Certified Solutions Architect and Developer – Associate · [LinkedIn](https://www.linkedin.com/in/jdgermosen)
+AWS Certified: Solutions Architect – Associate · Developer – Associate · Cloud Practitioner · [LinkedIn](https://www.linkedin.com/in/jdgermosen)
